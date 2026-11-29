@@ -9,7 +9,7 @@ class Profile(models.Model):
     bio = models.TextField(max_length=500, blank=True, null=True) # optional.
     website = models.URLField(blank=True, null=True) # optional.
     location = models.TextField(max_length=100, blank=True, null=True) # optional.
-    phone = models.IntegerField(max_length=10, blank=True, null=True) # optional. # TODO: change the dt to 'CharField' with max_length=10.
+    phone = models.IntegerField(blank=True, null=True) # optional. # TODO: change the dt to 'CharField' with max_length=10.
     linkedin_url = models.URLField()
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
