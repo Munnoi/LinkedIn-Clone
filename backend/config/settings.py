@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-7htl==q7_soq^7ce(f8(lvyl_674z&@3-gj-3)--d=k&&d=6nx
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'testserver']
 
 
 # Application definition
@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     "accounts",
     "profiles",
     "posts",
+    "connections",
 ]
 
 AUTH_USER_MODEL = "accounts.User"
@@ -66,7 +67,7 @@ SIMPLE_JWT = {
 }
 
 MIDDLEWARE = [
-    'corsheaders.middleware.CorsMiddleware', # CORS middleware.
+    'corsheaders.middleware.CorsMiddleware',
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
